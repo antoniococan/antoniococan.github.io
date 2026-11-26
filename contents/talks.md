@@ -2,7 +2,7 @@
 #### Talks
 
 - <strong>Algebraic Geometry of Characteristic Varieties in Anisotropic Hyperbolic Inverse Problems</strong>  
-  Analysis Seminar, University of Jyväskylä, Finland, Dec 2026
+  Analysis Seminar, University of Jyväskylä, Finland, Jan 2027
 - <strong>Anisotropic Maxwell</strong>  
   Jyväskylä Inverse Problems Seminar, University of Jyväskylä, Finland, Dec 2026
 - <strong>Characterization of uniqueness, stability, and reducibility for stiffness tensors in 2D</strong>  
