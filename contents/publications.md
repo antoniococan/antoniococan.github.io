@@ -1,6 +1,6 @@
 #### Submitted
 
-<strong>Characterization of uniqueness, stability, and reducibility for stiffness tensors in 2D</strong>  
+- <strong>Characterization of uniqueness, stability, and reducibility for stiffness tensors in 2D</strong>  
   Antonio Cocan, Maarten V. de Hoop, Joonas Ilmavirta, Matti Lassas and Anthony Várilly-Alvarado  
   Preprint to appear, arXiv: , Dec 2026  
   [arXiv]() <span>·</span> [PDF]()
