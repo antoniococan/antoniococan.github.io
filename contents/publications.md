@@ -2,7 +2,7 @@
 
 - <strong>Characterization of uniqueness, stability, and reducibility for stiffness tensors in 2D</strong>  
   Antonio Cocan, Maarten V. de Hoop, Joonas Ilmavirta, Matti Lassas and Anthony Várilly-Alvarado  
-  Preprint to appear, arXiv: , Dec 2026  
+  Preprint to appear, arXiv: 2612.06146, Dec 2026  
   [arXiv](https://arxiv.org/abs/2612.06146) <span>·</span> [PDF](https://arxiv.org/pdf/2612.06146)
 
 - <strong>Generic Recovery of Permittivity and Permeability in Anisotropic Maxwell Systems</strong>  
