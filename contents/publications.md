@@ -22,10 +22,6 @@
 
 - <strong>Lack of coordinate freedom in elastic geometry</strong>  
   Antonio Cocan, Joonas Ilmavirta, Jonne Nyberg  
-  Preprint, arXiv: , Month 2027  
-  [arXiv]() <span>·</span> [PDF]()
 
 - <strong>Higher Dimensional Slowness Surface Distortion</strong>  
   Antonio Cocan, Joonas Ilmavirta  
-  Preprint, arXiv: , Month 2027  
-  [arXiv]() <span>·</span> [PDF]()
