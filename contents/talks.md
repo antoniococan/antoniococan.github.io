@@ -4,6 +4,8 @@
 - <strong>Thesis Defence</strong>  
   University of Jyväskylä, Finland, Jan 2027
 - <strong>Algebraic Geometry of Characteristic Varieties in Anisotropic Hyperbolic Inverse Problems</strong>  
+  Special Nonlinear Algebra Day, Max Planck Institute for Mathematics in the Sciences, Leipzig, Germany, Jan 2027
+- <strong>Algebraic Geometry of Characteristic Varieties in Anisotropic Hyperbolic Inverse Problems</strong>  
   Analysis Seminar, University of Jyväskylä, Finland, Jan 2027
 - <strong>Generic Recovery of Permittivity and Permeability in Anisotropic Maxwell Systems</strong>  
   Jyväskylä Inverse Problems Seminar, University of Jyväskylä, Finland, Dec 2026
@@ -26,6 +28,7 @@
 
 #### Conferences & Research Visits
 
+- Ten Years Nonlinear Algebra at the Max Planck Institute for Mathematics in the Sciences, 2027, Leipzig, Germany
 - Inverse Days 2026, Jyväskylä, Finland
 - Research visit to Kaie Kubjas at Aalto University, Espoo, Finland
 - Inverse Days 2025, Helsinki, Finland
