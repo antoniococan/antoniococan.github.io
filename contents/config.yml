@@ -5,6 +5,8 @@ profile-role: Doctoral Researcher in Mathematics
 profile-affiliation: |
   Department of Mathematics
   University of Jyväskylä
+# To hide this line, leave only two quotes: ''
+profile-status: 'Looking for a postdoc position, starting after my graduation in February 2027.'
 copyright-text: '© Antonio Cocan 2026. All Rights Reserved.'
 last-updated: 'Last updated: 16 December 2026'
 github-link:
