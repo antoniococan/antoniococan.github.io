@@ -1,4 +1,4 @@
-I work on inverse problems using algebraic geometry, with a particular focus on applying algebraic varieties and scheme theory to inverse problems. I also use computational algebra, mainly the Magma computer algebra system, in my research.
+Doctoral researcher in mathematics specializing in inverse problems and algebraic geometry, with a particular focus on the application of algebraic varieties and scheme theory to inverse problems. I have practical experience with computational algebra, including the use of the MAGMA computer algebra system in research.
 
 #### Education
 
@@ -12,6 +12,10 @@ I work on inverse problems using algebraic geometry, with a particular focus on 
 - <span class="when">2015–2019</span> <strong>BSc, Economics and Mathematics</strong>
 
 </div>
+
+#### Research Interests
+
+Inverse problems; algebraic geometry; computational algebra.
 
 #### Technical skills
 
