@@ -1,15 +1,14 @@
+#### Course instructor
 
-#### Teaching Experience
+I designed and delivered both courses independently: lectures, course materials, exercise sheets and examinations, as well as assessment, grading and final evaluation.
 
-- <strong>Course Instructor – Algebraic Geometry I: Affine and Projective Varieties (6 ECTS)</strong>  
-  University of Jyväskylä, Finland, Spring 2026  
-  Language of instruction: English  
-  <strong>Independently designed and delivered the course. In particular, I prepared lectures, course materials, exercise sheets and examinations. I was responsible for student assessment, grading and final evaluation.</strong>
-- <strong>Course Instructor – Algebraic Geometry II: Scheme Theory (6 ECTS)</strong>  
-  University of Jyväskylä, Finland, Spring 2026  
-  Language of instruction: English  
-  <strong>Independently designed and delivered the course. In particular, I prepared lectures, course materials, exercise sheets and examinations. I was responsible for student assessment, grading and final evaluation.</strong>
-- <strong>Teaching Assistant – Algebraic Topology (10 ECTS)</strong>  
-  University of Jyväskylä, Finland, Spring 2025  
-  Language of instruction: English  
-  <strong>I assisted in teaching and supporting students throughout the course. I was responsible for exercise sessions and problem-solving.</strong>
+- <span class="when">Spring 2026</span> <strong>Algebraic Geometry I: Affine and Projective Varieties</strong>  
+  6 ECTS · University of Jyväskylä · taught in English
+- <span class="when">Spring 2026</span> <strong>Algebraic Geometry II: Scheme Theory</strong>  
+  6 ECTS · University of Jyväskylä · taught in English
+
+#### Teaching assistant
+
+- <span class="when">Spring 2025</span> <strong>Algebraic Topology</strong>  
+  10 ECTS · University of Jyväskylä · taught in English  
+  Responsible for exercise sessions and problem-solving.

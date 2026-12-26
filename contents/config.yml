@@ -1,4 +1,4 @@
-title: Antonio Cocan's Homepage
+title: Antonio Cocan | Mathematics, University of Jyväskylä
 page-top-title: Antonio Cocan
 profile-name: Antonio Cocan
 profile-role: Doctoral Researcher in Mathematics
@@ -6,28 +6,24 @@ profile-affiliation: |
   Department of Mathematics
   University of Jyväskylä
 copyright-text: '© Antonio Cocan 2026. All Rights Reserved.'
-last-updated: 'Last updated: 26.11.2026.'
+last-updated: 'Last updated: 16 December 2026'
 github-link:
-  text: Github
-  href: 
+  text: GitHub
+  href: https://github.com/antoniococan
 license-link:
   text: License
   href: https://github.com/antoniococan/antoniococan.github.io/blob/main/LICENSE
 sections:
   - id: home
-    nav: HOME
-    title: RESEARCH PROFILE
-    icon: bi-person-lines-fill
+    nav: Home
+    title: Research profile
     href: '#page-top' # Default to '#<id>' if not specified
   - id: publications
-    nav: PUBLICATIONS
-    title: PUBLICATIONS
-    icon: bi-file-text-fill
+    nav: Publications
+    title: Publications
   - id: talks
-    nav: CONFERENCES & TALKS
-    title: CONFERENCES & TALKS
-    icon: bi-easel-fill
+    nav: Conferences & talks
+    title: Conferences & talks
   - id: teaching
-    nav: TEACHING
-    title: TEACHING
-    icon: bi-book-fill
+    nav: Teaching
+    title: Teaching
