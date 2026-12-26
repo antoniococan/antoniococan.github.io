@@ -1,19 +1,18 @@
-
-<!--
-[![senli1073](https://img.shields.io/badge/senli1073-github-blue?logo=github)](https://github.com/senli1073)
--->
-
-Doctoral researcher in mathematics specializing in inverse problems and algebraic geometry, with a particular focus on the application of algebraic varieties and scheme theory to inverse problems. I have practical experience with computational algebra, including the use of the MAGMA computer algebra system in research.
+I work on inverse problems using algebraic geometry, with a particular focus on applying algebraic varieties and scheme theory to inverse problems. I also use computational algebra, mainly the Magma computer algebra system, in my research.
 
 #### Education
-<strong>PhD, Mathematics, University of Jyväskylä, 2022-present.</strong> Thesis submitted in November 2026; expected graduation in February 2027.  
-Advisor(s): [Joonas Ilmavirta](https://users.jyu.fi/~jojapeil/) & [Anthony Várilly-Alvarado](https://math.rice.edu/~av15/)  
-<strong>MSc, Mathematics, University of Gothenburg, 2019-2021.</strong>  
-Advisor: [Dennis Eriksson](https://denniseriksson-math.github.io/Dennis-Math/)  
-<strong>BSc, Economics and Mathematics, 2015-2019.</strong>
 
-#### Research Interests
-Inverse problems; algebraic geometry; computational algebra.
+<div class="plain">
 
-#### Technical and Computational Skills
-Magma, Mathematica, C, C++, Raylib, Git, Latex, Linux, Windows, MacOS
+- <span class="when">2022–present</span> <strong>PhD, Mathematics</strong>, University of Jyväskylä  
+  Thesis submitted in November 2026; expected graduation in February 2027.  
+  Advisors: [Joonas Ilmavirta](https://users.jyu.fi/~jojapeil/) and [Anthony Várilly-Alvarado](https://math.rice.edu/~av15/)
+- <span class="when">2019–2021</span> <strong>MSc, Mathematics</strong>, University of Gothenburg  
+  Advisor: [Dennis Eriksson](https://denniseriksson-math.github.io/Dennis-Math/)
+- <span class="when">2015–2019</span> <strong>BSc, Economics and Mathematics</strong>
+
+</div>
+
+#### Technical skills
+
+Magma, Mathematica, C, C++, Raylib, Git, LaTeX, Linux, Windows, macOS

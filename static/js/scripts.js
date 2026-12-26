@@ -20,7 +20,7 @@ function setElementValue(element, value) {
         if ('text' in value) {
             element.textContent = decodeText(value.text);
         }
-        if ('href' in value && element instanceof HTMLAnchorElement) {
+        if (value.href && element instanceof HTMLAnchorElement) {
             element.href = value.href;
         }
         return;
@@ -61,7 +61,7 @@ function renderNavigation(navItems) {
     blogItem.className = 'nav-item';
     blogLink.className = 'nav-link me-lg-3';
     blogLink.href = 'https://antoniococan.github.io/blogcocan/';
-    blogLink.textContent = 'BLOG';
+    blogLink.textContent = 'Blog';
 
     blogItem.appendChild(blogLink);
     navbarItems.appendChild(blogItem);

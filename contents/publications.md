@@ -1,27 +1,18 @@
 #### Submitted
 
-- <strong>Characterization of uniqueness, stability, and reducibility for stiffness tensors in 2D</strong>  
-  Antonio Cocan, Maarten V. de Hoop, Joonas Ilmavirta, Matti Lassas and Anthony Várilly-Alvarado  
-  Preprint to appear, arXiv: 2612.06146, Dec 2026  
-  [arXiv](https://arxiv.org/abs/2612.06146) <span>·</span> [PDF](https://arxiv.org/pdf/2612.06146)
+- <span class="when">Dec 2026</span> [Characterization of uniqueness, stability, and reducibility for stiffness tensors in 2D](https://arxiv.org/abs/2612.06146)  
+  <b>A. Cocan</b>, M. V. de Hoop, J. Ilmavirta, M. Lassas, A. Várilly-Alvarado  
+  arXiv:2612.06146 · [PDF](https://arxiv.org/pdf/2612.06146)
+- <span class="when">Aug 2026</span> [Generic Recovery of Permittivity and Permeability in Anisotropic Maxwell Systems](https://arxiv.org/abs/2608.02900)  
+  <b>A. Cocan</b>, M. V. de Hoop, J. Ilmavirta, M. Lassas, A. Várilly-Alvarado  
+  arXiv:2608.02900 · [PDF](https://arxiv.org/pdf/2608.02900)
+- <span class="when">Jun 2026</span> [Classification of singularities of planar slowness surfaces](https://arxiv.org/abs/2606.28527)  
+  <b>A. Cocan</b>, M. V. de Hoop, J. Ilmavirta, P. Kirkkopelto, A. Kykkänen  
+  arXiv:2606.28527 · [PDF](https://arxiv.org/pdf/2606.28527)
 
-- <strong>Generic Recovery of Permittivity and Permeability in Anisotropic Maxwell Systems</strong>  
-  Antonio Cocan, Maarten V. de Hoop, Joonas Ilmavirta, Matti Lassas and Anthony Várilly-Alvarado  
-  Preprint, arXiv: 2608.02900, Aug 2026  
-  [arXiv](https://arxiv.org/abs/2608.02900) <span>·</span> [PDF](https://arxiv.org/pdf/2608.02900)
-- <strong>Classification of singularities of planar slowness surfaces</strong>  
-  Antonio Cocan, Maarten V. de Hoop, Joonas Ilmavirta, Pieti Kirkkopelto and Antti Kykkänen  
-  Preprint, arXiv: 2606.28527, Jun 2026  
-  [arXiv](https://arxiv.org/abs/2606.28527) <span>·</span> [PDF](https://arxiv.org/pdf/2606.28527)
-
-#### Published
-
-- Soon
-
-#### Working Papers
+#### In preparation
 
 - <strong>Lack of coordinate freedom in elastic geometry</strong>  
-  Antonio Cocan, Joonas Ilmavirta, Jonne Nyberg  
-
+  <b>A. Cocan</b>, J. Ilmavirta, J. Nyberg
 - <strong>Higher Dimensional Slowness Surface Distortion</strong>  
-  Antonio Cocan, Joonas Ilmavirta  
+  <b>A. Cocan</b>, J. Ilmavirta
