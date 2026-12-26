@@ -12,11 +12,12 @@
         h1 { font: 600 1.8rem/1.2 Newsreader, serif; margin: 20px 0 8px; }
         p { margin: 0 0 24px; }
         a { color: #A51C30; font-weight: 600; margin-right: 24px; text-underline-offset: 3px; }
-        @media (prefers-color-scheme: dark) {
-            body { background: #1b1617; color: #ece4e1; }
-            .set, a { color: #ee8c9a; }
-        }
     </style>
+    <style id="dark-theme" media="(prefers-color-scheme: dark)">
+        body { background: #1b1617; color: #ece4e1; }
+        .set, a { color: #ee8c9a; }
+    </style>
+    <script src="/static/js/theme.js"></script>
     <meta name="color-scheme" content="light dark">
 </head>
 <body>

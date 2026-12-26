@@ -357,6 +357,7 @@ window.addEventListener('DOMContentLoaded', event => {
 
             return Promise.all(getConfiguredSections(yml).map(loadMarkdownSection));
         })
+        .then(() => window.addFeatures && window.addFeatures())
         .then(() => typesetMath())
         .then(() => {
             // Handle links to dynamically generated sections
