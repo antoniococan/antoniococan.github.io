@@ -1,0 +1,3 @@
+- <span class="when">Jan 2027</span> [Thesis defence, University of Jyväskylä](#talks)
+- <span class="when">Jan 2027</span> [Talk at the Special Nonlinear Algebra Day, MPI Leipzig](#talks)
+- <span class="when">Dec 2026</span> [New preprint on stiffness tensors in 2D](https://arxiv.org/abs/2612.06146)
