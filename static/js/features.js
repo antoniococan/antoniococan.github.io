@@ -29,6 +29,20 @@ window.addFeatures = () => {
         skills.classList.add('tags');
     }
 
+    // Publications: "arXiv:2612.06146 · PDF" becomes two buttons
+    document.querySelectorAll('#publications-md a[href*="arxiv.org/pdf/"]').forEach((pdf) => {
+        const text = pdf.previousSibling;
+        const match = text && text.nodeType === Node.TEXT_NODE && text.textContent.match(/arXiv:(\S+)\s*·\s*$/);
+        if (!match) return;
+        const arxiv = document.createElement('a');
+        arxiv.href = `https://arxiv.org/abs/${match[1]}`;
+        arxiv.textContent = `arXiv:${match[1]}`;
+        arxiv.className = 'paper-button';
+        pdf.className = 'paper-button';
+        text.textContent = text.textContent.slice(0, match.index);
+        pdf.before(arxiv);
+    });
+
     // Back to top, on phones
     const top = document.createElement('a');
     top.href = '#page-top';
