@@ -123,9 +123,12 @@ body > .cv-content { text-align: center; background: none !important; }
 .cv-divider { margin-inline: auto; background: var(--gold); }
 /* The footer always has the colour of the menu bar */
 .bg-bottom { padding: 48px 16px !important; background: var(--nav); border-top: 1px solid var(--gold); }
+/* Text and links look like those in the menu bar */
 footer .text-white-50, footer .text-white-50 a { color: var(--nav-ink) !important; }
+footer .text-white-50 a { font-weight: 600; text-decoration: none; }
+footer .text-white-50 a:hover, footer .text-white-50 a:focus-visible { color: var(--cover-gold) !important; text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 5px; }
 footer .container { padding: 0 !important; }
-footer .text-white-50 { font-size: 18px; line-height: 27px; }
+footer .text-white-50, footer .text-white-50 div { font-size: 18px; font-weight: 400; line-height: 27px; }
 .to-top { background: var(--cover); color: var(--cover-gold); border: 1px solid var(--gold); }
 
 @media (min-width: 601px) {
