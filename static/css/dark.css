@@ -1,21 +1,23 @@
 /* Dark theme: only the colours change. The media attribute of its <link>
    and theme.js decide when it is used. */
 :root {
-    --desk: #0d1728;
     --page: #0d1728;
-    --band: #13213a;
+    --section-1: #13213a;
+    --section-2: #0d1728;
+    --section-3: #13213a;
+    --section-4: #0d1728;
+    --heading: #f6eed9;
+    --title-text: #f6eed9;
+    --title-quiet: #c7c1b3;
+    --title-gold: #dcc48b;
+    --title-link: #dcc48b;
     --ink: #ece3d0;
     --muted: #b9af9b;
     --accent: #dcc48b;
     --line: #353d4e;
-    --sheet-line: transparent;
-    --sheet-shadow: none;
     --nav: #09101e;
     --cover: #09101e;
     --footer: #070d18;
     --skeleton-base: #25324a;
 }
 .skeleton-block::after { background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .08), transparent); }
-/* No sheets of paper here: the sections are bands across the whole page */
-#sections { max-width: none; margin-bottom: 0; border: 0; }
-#sections section + section { border-top: 0; }

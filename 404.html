@@ -7,16 +7,16 @@
     <link rel="icon" type="image/x-icon" href="/static/assets/favicon.ico">
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&amp;family=Old+Standard+TT&amp;display=swap" rel="stylesheet">
     <style>
-        :root { --page: #002147; }
-        body { margin: 0; min-height: 100vh; display: grid; place-content: center; padding: 24px; box-sizing: border-box; background: var(--page); color: #f6eed9; font: 1.3rem/1.5 "EB Garamond", Georgia, serif; }
+        :root { --page: #fdfaf3; --text: #222; --gold: #7a5c1e; --link: #002147; }
+        body { margin: 0; min-height: 100vh; display: grid; place-content: center; padding: 24px; box-sizing: border-box; background: var(--page); color: var(--text); font: 1.3rem/1.5 "EB Garamond", Georgia, serif; }
         main { text-align: center; }
-        .set { font: italic 500 clamp(2rem, 7vw, 4rem)/1.2 "EB Garamond", Georgia, serif; color: #dcc48b; }
+        .set { font: italic 500 clamp(2rem, 7vw, 4rem)/1.2 "EB Garamond", Georgia, serif; color: var(--gold); }
         h1 { font: 400 clamp(1.3rem, 4.6vw, 1.9rem)/1.25 "Old Standard TT", Georgia, serif; text-transform: uppercase; letter-spacing: .08em; margin: 18px 0 8px; }
         p { margin: 0 0 20px; }
-        a { color: #dcc48b; font-weight: 600; margin: 0 12px; text-underline-offset: 3px; }
+        a { color: var(--link); font-weight: 600; margin: 0 12px; text-underline-offset: 3px; }
     </style>
     <style id="dark-theme" media="(prefers-color-scheme: dark)">
-        :root { --page: #0d1728; }
+        :root { --page: #0d1728; --text: #f6eed9; --gold: #dcc48b; --link: #dcc48b; }
     </style>
     <script src="/static/js/theme.js"></script>
     <meta name="color-scheme" content="light dark">
