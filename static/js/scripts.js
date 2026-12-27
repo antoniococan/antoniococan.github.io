@@ -12,7 +12,8 @@ function stringifyValue(value) {
 function decodeText(value) {
     const textarea = document.createElement('textarea');
     textarea.innerHTML = String(value);
-    return textarea.value;
+    // {year} in contents/config.yml becomes the current year
+    return textarea.value.replaceAll('{year}', new Date().getFullYear());
 }
 
 function setElementValue(element, value) {
