@@ -1,28 +1,15 @@
-/* Dark theme. The media attribute of its <link> and theme.js decide when it is used. */
-:root { --h-title-color: #ee8c9a; --skeleton-base: #352c2d; }
-html, body, .cv-content, body > main { background: #1b1617 !important; }
-body, section .main-body, .cv-content p { color: #ece4e1; }
-.page-skeleton { background: #1b1617; }
+/* Dark theme: only the colours change. The media attribute of its <link>
+   and theme.js decide when it is used. */
+:root {
+    --page: #0d1728;
+    --band: #13213a;
+    --ink: #ece3d0;
+    --muted: #b9af9b;
+    --accent: #dcc48b;
+    --line: #4d4a3a;
+    --nav: #09101e;
+    --cover: #09101e;
+    --footer: #070d18;
+    --skeleton-base: #25324a;
+}
 .skeleton-block::after { background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .08), transparent); }
-.skeleton-section-light, #sections section { background: #1b1617 !important; }
-.skeleton-section-gray, .profile-header, #sections section:nth-child(even) { background: #241d1e !important; }
-#mainNav { background: #151112; border-color: #c2475a; }
-#mainNav .navbar-brand, #mainNav .nav-link, #mainNav .navbar-toggler { color: #f3ecea !important; }
-#mainNav .navbar-toggler { border-color: #6a5a5a; }
-.profile-header h1, .profile-status, .main-body h4, .profile-news h2, .profile-news a { color: #f3ecea; }
-#mainNav .nav-link:hover, #mainNav .nav-link.active, .profile-role, .profile-links a, .profile-links i, .main-body a, section header h2,
-.cv-content h1, .cv-content a, .cv-content i, .cv-highlight { color: #ee8c9a !important; }
-.cv-divider { background: #ee8c9a; }
-.profile-affiliation, .profile-news span, .main-body .when { color: #bfb1ad; }
-.profile-news { border-color: #4a3d3d; }
-.profile-news a { text-decoration-color: #ee8c9a; }
-.profile-photo { border-color: #4a3d3d; }
-.bg-bottom { background-color: #6f1424; }
-.theme-button { color: #f3ecea; }
-.theme-button:hover { background: rgba(238, 140, 154, .18); }
-.main-body .by-year .when b { color: #ee8c9a; }
-.main-body .by-year .new-year { border-color: #4a3d3d; }
-.main-body .plain li::before { background: #1b1617; border-color: #ee8c9a; }
-.main-body .plain li:first-child::before { background: #ee8c9a; }
-.main-body .plain li:not(:last-child)::after { background: #4a3d3d; }
-.main-body .tags span { border-color: #5a4a4a; }
