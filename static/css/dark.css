@@ -2,6 +2,7 @@
    and theme.js decide when it is used. */
 :root {
     --page: #0d1728;
+    --curve: #f6eed9;
     --section-1: #13213a;
     --section-2: #0d1728;
     --section-3: #13213a;
