@@ -86,13 +86,14 @@ body, section .main-body { color: var(--ink); }
 .profile-header h1::after { content: ""; display: block; width: min(560px, 100%); height: 12px; margin: 13px auto 10px; background: var(--title-line); }
 .profile-role { font-size: 1.4rem; font-style: italic; color: var(--title-gold); }
 .profile-affiliation { font-size: 1.16rem; color: var(--title-text); opacity: .88; }
-.profile-status { margin: 0 auto 10px; font-size: 1.22rem; font-weight: 600; color: var(--title-text); }
 .profile-links { justify-content: center; font-size: 1.16rem; }
 .profile-links a, .profile-links i { color: var(--title-link); }
 .profile-links a:hover { color: var(--title-text); }
 .profile-description { max-width: 640px; margin: 25px auto 0; font-size: 1.2rem; line-height: 1.6; color: var(--title-text); text-wrap: pretty; }
 .profile-description::before, .profile-description::after { content: ""; display: block; width: min(560px, 100%); height: 1px; margin: 0 auto 18px; background: linear-gradient(90deg, transparent, var(--gold) 28%, var(--gold) 72%, transparent); }
 .profile-description::after { margin: 20px auto 0; }
+.profile-description p { margin: 0; }
+.profile-description .profile-status { max-width: none; margin-top: 14px; font-size: inherit; font-weight: 600; line-height: inherit; color: inherit; }
 
 /* Sections */
 #sections section { padding: 54px 0; }
@@ -146,6 +147,5 @@ footer .text-white-50, footer .text-white-50 div { font-size: 18px; font-weight:
     #sections section { padding: 40px 0; }
 }
 @media (max-width: 600px) {
-    .profile-status { margin: 4px auto 6px; }
     .profile-links { margin-top: 0; }
 }
