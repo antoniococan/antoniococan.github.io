@@ -119,12 +119,13 @@ section .main-body { font-size: 1.22rem; font-weight: 400; line-height: 1.5; }
 .main-body .plain li:first-child::before { background: var(--accent); }
 .main-body .plain li:not(:last-child)::after { background: var(--gold); }
 
-/* My research: each topic has its picture beside the text */
+/* My research: each topic has two pictures beside the text */
 .main-body h5 { margin: 0 0 6px; font-family: var(--book); font-size: 1.32rem; font-weight: 600; color: var(--accent); }
 #home-md > h4:first-child + p { max-width: none; }
 .main-body .topic { margin: 26px 0; }
 .main-body .topic p { margin: 0; }
-.main-body .topic figure { margin: 0; text-align: center; }
+.main-body .topic .pair { display: flex; align-items: flex-end; gap: 24px; }
+.main-body .topic figure { flex: 1; margin: 0; text-align: center; }
 .main-body .topic svg { display: block; width: 100%; max-width: 230px; margin: 0 auto 8px; }
 .main-body .topic figcaption { font-size: 1.05rem; font-style: italic; color: var(--muted); }
 
@@ -155,10 +156,12 @@ footer .text-white-50, footer .text-white-50 div { font-size: 18px; font-weight:
 .to-top { background: var(--cover); color: var(--cover-gold); border: 1px solid var(--gold); }
 
 @media (min-width: 768px) {
-    .main-body .topic { display: grid; grid-template-columns: 1fr 230px; gap: 44px; align-items: center; }
+    .main-body .topic { display: grid; grid-template-columns: 1fr min(400px, 50%); gap: 40px; align-items: center; }
+    /* Second part of a topic: close to the text above it */
+    .main-body .topic.continued { align-items: start; margin-top: 12px; }
 }
 @media (max-width: 767px) {
-    .main-body .topic figure { margin: 16px 0 30px; }
+    .main-body .topic .pair { justify-content: center; gap: 16px; margin: 18px 0 32px; }
 }
 
 @media (min-width: 601px) {
