@@ -37,6 +37,7 @@ body, section .main-body { color: var(--ink); }
 /* Menu */
 #mainNav { background: var(--nav); border-bottom: 1px solid var(--gold); box-shadow: none !important; }
 #mainNav .navbar-brand, #mainNav .nav-link, #mainNav .navbar-toggler, .theme-button { color: var(--nav-ink) !important; }
+#mainNav .navbar-brand:hover, #mainNav .navbar-toggler:hover { color: var(--cover-gold) !important; }
 #mainNav .nav-link:hover, #mainNav .nav-link.active { color: var(--cover-gold) !important; text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 5px; }
 .theme-button:hover { background: none; color: var(--cover-gold) !important; }
 
@@ -117,7 +118,10 @@ section .main-body { font-size: 1.22rem; font-weight: 400; line-height: 1.5; }
 /* CV page, footer, back to top */
 body > .cv-content { text-align: center; background: none !important; }
 .cv-content h1 { color: var(--heading); }
-.cv-content a, .cv-content i, .cv-highlight { color: var(--title-link); }
+.cv-content a, .cv-content a:hover, .cv-content i, .cv-highlight { color: var(--title-link); }
+.cv-content p a, .cv-content a:hover { text-decoration: underline 1px solid var(--gold); text-underline-offset: 3px; }
+.cv-content a:hover { color: var(--title-gold); }
+.cv-content a:hover i { color: inherit; }
 .cv-content h1 { font-family: var(--title) !important; font-size: min(3.4rem, 10vw); font-weight: 600; line-height: 1.15; }
 .cv-content h1 i { margin-right: .35em; }
 .cv-content p { font-size: 1.25rem; font-weight: 400; color: var(--title-text); }
