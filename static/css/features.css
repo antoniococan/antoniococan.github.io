@@ -2,11 +2,17 @@
 .theme-button { order: 3; width: 44px; height: 44px; margin-left: 12px; border: 0; border-radius: 50%; background: none; color: #212529; font-size: 1.1rem; }
 .theme-button:hover { background: rgba(165, 28, 48, .1); }
 
-/* Past talks, grouped by year */
+/* Dated lists, grouped by year */
 .main-body .by-year .when { display: grid; grid-template-columns: 62px auto; align-items: baseline; }
 .main-body .by-year .when b { font: 600 1.45rem/1 "Newsreader", Georgia, serif; color: #A51C30; }
 .main-body .by-year .new-year { border-top: 1px solid #dccfc4; padding-top: 14px; }
 .main-body .by-year .new-year .when { top: 10px; }
+
+#teaching-md .by-year li { padding-left: 134px; }
+
+/* Technical skills as tags */
+.main-body .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.main-body .tags span { padding: 3px 12px; border: 1px solid #dccfc4; border-radius: 6px; }
 
 /* Education timeline */
 .main-body .plain li { padding-left: 152px; padding-bottom: 24px; max-width: 800px; }
@@ -24,6 +30,7 @@
     .to-top:hover { color: #fff; }
 }
 @media (max-width: 600px) {
+    #teaching-md .by-year li { padding-left: 0; }
     .main-body .by-year .when { display: flex; gap: 8px; }
     .main-body .by-year .when b:empty { display: none; }
     .main-body .plain li { padding-left: 30px; }

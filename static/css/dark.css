@@ -25,3 +25,4 @@ body, section .main-body, .cv-content p { color: #ece4e1; }
 .main-body .plain li::before { background: #1b1617; border-color: #ee8c9a; }
 .main-body .plain li:first-child::before { background: #ee8c9a; }
 .main-body .plain li:not(:last-child)::after { background: #4a3d3d; }
+.main-body .tags span { border-color: #5a4a4a; }

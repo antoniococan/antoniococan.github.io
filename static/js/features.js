@@ -1,17 +1,33 @@
 window.addFeatures = () => {
-    // Past talks: show each year once
-    const heading = [...document.querySelectorAll('#talks-md h4')].find((h) => h.textContent.trim() === 'Past talks');
-    if (heading) {
-        let last = '';
-        [...heading.nextElementSibling.children].forEach((item) => {
+    // Dated lists: show each year once ("Dec 2026" or "Spring 2026")
+    document.querySelectorAll('#publications-md ul, #talks-md ul, #teaching-md ul').forEach((list) => {
+        const dates = [...list.children].map((item) => {
             const when = item.querySelector('.when');
-            const [month, year] = when.textContent.trim().split(' ');
-            when.innerHTML = `<b>${year === last ? '' : year}</b> ${month}`;
-            if (year !== last) item.classList.add('new-year');
-            last = year;
+            return when && when.textContent.trim().match(/^(\S+) (\d{4})$/);
         });
-        heading.nextElementSibling.classList.add('by-year');
+        if (!dates.length || !dates.every(Boolean)) return;
+        [...list.children].forEach((item, i) => {
+            const [, part, year] = dates[i];
+            const isNew = i === 0 || dates[i - 1][2] !== year;
+            item.querySelector('.when').innerHTML = `<b>${isNew ? year : ''}</b> ${part}`;
+            item.classList.toggle('new-year', isNew);
+        });
+        list.classList.add('by-year');
+    });
+
+    // Technical skills: one tag for each item between commas
+    const heading = [...document.querySelectorAll('#home-md h4')].find((h) => h.textContent.trim() === 'Technical skills');
+    const skills = heading && heading.nextElementSibling;
+    if (skills && skills.tagName === 'P') {
+        const tags = skills.textContent.split(',').map((skill) => {
+            const tag = document.createElement('span');
+            tag.textContent = skill.trim();
+            return tag;
+        });
+        skills.replaceChildren(...tags);
+        skills.classList.add('tags');
     }
+
     // Back to top, on phones
     const top = document.createElement('a');
     top.href = '#page-top';
