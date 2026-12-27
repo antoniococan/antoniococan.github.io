@@ -1,7 +1,7 @@
 title: Antonio Cocan | Mathematics, University of Jyväskylä
 page-top-title: Antonio Cocan
 profile-name: Antonio Cocan
-profile-role: Doctoral Researcher in Mathematics
+profile-role: Postdoctoral Researcher in Mathematics
 profile-affiliation: |
   Department of Mathematics
   University of Jyväskylä
@@ -9,8 +9,9 @@ profile-affiliation: |
 profile-status: 'I am currently seeking a postdoctoral position starting in Autumn 2027.'
 # The description on the title page, below the links
 profile-description: >-
-  Doctoral researcher in mathematics specializing in inverse problems and algebraic geometry, with a particular focus on the application of algebraic varieties and scheme theory to inverse problems. I have practical experience with computational algebra, including the use of the MAGMA computer algebra system in research.
-copyright-text: '© Antonio Cocan 2026. All Rights Reserved.'
+  Mathematician specializing in inverse problems and algebraic geometry, with a particular focus on the application of algebraic varieties and scheme theory to inverse problems. I have practical experience with computational algebra, including the use of the MAGMA computer algebra system in research.
+# {year} is always the current year
+copyright-text: '© Antonio Cocan {year}. All Rights Reserved.'
 last-updated: 'Last updated: 27 December 2026'
 github-link:
   text: GitHub

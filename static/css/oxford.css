@@ -121,7 +121,7 @@ section .main-body { font-size: 1.22rem; font-weight: 400; line-height: 1.5; }
 
 /* My research: each topic has two pictures beside the text */
 .main-body h5 { margin: 0 0 6px; font-family: var(--book); font-size: 1.32rem; font-weight: 600; color: var(--accent); }
-#home-md > h4:first-child + p { max-width: none; }
+#home-md > p:has(+ .topic) { max-width: none; }
 .main-body .topic { margin: 26px 0; }
 .main-body .topic p { margin: 0; }
 .main-body .topic .pair { display: flex; align-items: flex-end; gap: 24px; }

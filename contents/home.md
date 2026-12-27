@@ -1,3 +1,27 @@
+#### Academic background
+
+<div class="plain">
+
+- <span class="when">2027</span> <strong>Postdoctoral Researcher, Mathematics</strong>, University of Jyväskylä  
+  January to August 2027
+- <span class="when">2022–2026</span> <strong>PhD, Mathematics</strong>, University of Jyväskylä  
+  Thesis approved for public defence in December 2026.  
+  Defence on 22 January 2027; expected graduation in February 2027.  
+  Advisors: [Joonas Ilmavirta](https://users.jyu.fi/~jojapeil/) and [Anthony Várilly-Alvarado](https://math.rice.edu/~av15/)
+- <span class="when">2019–2021</span> <strong>MSc, Mathematics</strong>, University of Gothenburg  
+  Advisor: [Dennis Eriksson](https://denniseriksson-math.github.io/Dennis-Math/)
+- <span class="when">2015–2019</span> <strong>BSc, Economics and Mathematics</strong>
+
+</div>
+
+#### Research interests
+
+Inverse problems; algebraic geometry; computational algebra.
+
+#### Technical skills
+
+Magma, Mathematica, C, C++, Raylib, Git, LaTeX, Linux, Windows, macOS
+
 #### My research
 
 Can the properties of a material be recovered from the way waves travel through it? I study this inverse problem in anisotropic materials, where the speed of a wave depends on its direction. The possible speeds are recorded by a surface given by polynomial equations, so questions about the material become questions in algebraic geometry. I explain this step by step in my blog series [What Waves Reveal](https://antoniococan.github.io/blogcocan/topics/research/what-waves-reveal/).
@@ -59,24 +83,3 @@ For electromagnetic waves it is the *Fresnel surface*, which comes from Maxwell�
 </figure>
 </div>
 </div>
-
-#### Education
-
-<div class="plain">
-
-- <span class="when">2022–present</span> <strong>PhD, Mathematics</strong>, University of Jyväskylä  
-  Thesis submitted in November 2026; expected graduation in February 2027.  
-  Advisors: [Joonas Ilmavirta](https://users.jyu.fi/~jojapeil/) and [Anthony Várilly-Alvarado](https://math.rice.edu/~av15/)
-- <span class="when">2019–2021</span> <strong>MSc, Mathematics</strong>, University of Gothenburg  
-  Advisor: [Dennis Eriksson](https://denniseriksson-math.github.io/Dennis-Math/)
-- <span class="when">2015–2019</span> <strong>BSc, Economics and Mathematics</strong>
-
-</div>
-
-#### Research interests
-
-Inverse problems; algebraic geometry; computational algebra.
-
-#### Technical skills
-
-Magma, Mathematica, C, C++, Raylib, Git, LaTeX, Linux, Windows, macOS
