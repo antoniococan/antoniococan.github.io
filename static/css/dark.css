@@ -1,15 +1,21 @@
 /* Dark theme: only the colours change. The media attribute of its <link>
    and theme.js decide when it is used. */
 :root {
+    --desk: #0d1728;
     --page: #0d1728;
     --band: #13213a;
     --ink: #ece3d0;
     --muted: #b9af9b;
     --accent: #dcc48b;
-    --line: #4d4a3a;
+    --line: #353d4e;
+    --sheet-line: transparent;
+    --sheet-shadow: none;
     --nav: #09101e;
     --cover: #09101e;
     --footer: #070d18;
     --skeleton-base: #25324a;
 }
 .skeleton-block::after { background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .08), transparent); }
+/* No sheets of paper here: the sections are bands across the whole page */
+#sections { max-width: none; margin-bottom: 0; border: 0; }
+#sections section + section { border-top: 0; }
