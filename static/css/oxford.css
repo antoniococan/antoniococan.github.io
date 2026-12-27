@@ -81,7 +81,7 @@ body, section .main-body { color: var(--ink); }
 /* Title page */
 .profile-header { display: block; padding: 112px 20px 40px; text-align: center; background: var(--page) !important; color: var(--title-text); }
 .profile-container { display: block; max-width: none; margin: 0; }
-.profile-photo { width: 118px; height: 118px; margin: 0 auto 14px; padding: 3px; border: 2px solid var(--gold); background: none; box-shadow: none; }
+.profile-photo { width: 160px; height: 160px; margin: 0 auto 14px; padding: 3px; border: 2px solid var(--gold); background: none; box-shadow: none; }
 .profile-header h1 { margin: 0; font-family: var(--title) !important; font-size: min(4.1rem, 12.5vw); font-weight: 600; line-height: 1.15; color: var(--heading); }
 .profile-header h1::after { content: ""; display: block; width: min(560px, 100%); height: 12px; margin: 13px auto 10px; background: var(--title-line); }
 .profile-role { font-size: 1.4rem; font-style: italic; color: var(--title-gold); }
