@@ -1,6 +1,6 @@
 #### My research
 
-Can the properties of a material be recovered from the way waves travel through it? I study this inverse problem in anisotropic materials, where the speed of a wave depends on its direction. The possible speeds are recorded by a surface given by polynomial equations, so questions about the material become questions in algebraic geometry.
+Can the properties of a material be recovered from the way waves travel through it? I study this inverse problem in anisotropic materials, where the speed of a wave depends on its direction. The possible speeds are recorded by a surface given by polynomial equations, so questions about the material become questions in algebraic geometry. I explain this step by step in my blog series [What Waves Reveal](https://antoniococan.github.io/blogcocan/topics/research/what-waves-reveal/).
 
 <div class="topic">
 <div>
