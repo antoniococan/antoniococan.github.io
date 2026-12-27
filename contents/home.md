@@ -13,7 +13,7 @@ Doctoral researcher in mathematics specializing in inverse problems and algebrai
 
 </div>
 
-#### Research Interests
+#### Research interests
 
 Inverse problems; algebraic geometry; computational algebra.
 
