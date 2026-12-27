@@ -7,6 +7,9 @@ profile-affiliation: |
   University of Jyväskylä
 # To hide this line, leave only two quotes: ''
 profile-status: 'I am currently seeking a postdoctoral position starting in Autumn 2027.'
+# The description on the title page, below the links
+profile-description: >-
+  Doctoral researcher in mathematics specializing in inverse problems and algebraic geometry, with a particular focus on the application of algebraic varieties and scheme theory to inverse problems. I have practical experience with computational algebra, including the use of the MAGMA computer algebra system in research.
 copyright-text: '© Antonio Cocan 2026. All Rights Reserved.'
 last-updated: 'Last updated: 27 December 2026'
 github-link:
@@ -16,6 +19,9 @@ license-link:
   text: License
   href: https://github.com/antoniococan/antoniococan.github.io/blob/main/LICENSE
 sections:
+  - id: latest
+    nav: false # Not in the menu
+    title: Latest
   - id: home
     nav: Home
     title: Research profile

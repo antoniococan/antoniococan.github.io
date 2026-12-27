@@ -88,7 +88,7 @@ function normalizeSections(sections) {
 
             return {
                 id: section.id,
-                nav: section.nav || section.text || section.id.toUpperCase(),
+                nav: section.nav === false ? '' : section.nav || section.text || section.id.toUpperCase(),
                 title: section.title || section.heading || section.nav || section.text || section.id.toUpperCase(),
                 icon: section.icon || '',
                 href: section.href || '#' + section.id,

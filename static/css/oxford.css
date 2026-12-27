@@ -90,16 +90,14 @@ body, section .main-body { color: var(--ink); }
 .profile-links { justify-content: center; font-size: 1.16rem; }
 .profile-links a, .profile-links i { color: var(--title-link); }
 .profile-links a:hover { color: var(--title-text); }
-.profile-news { max-width: 560px; margin: 20px auto 0; border: 0; padding: 0; text-align: left; }
-.profile-news::before { content: ""; display: block; height: 12px; margin-bottom: 13px; background: var(--title-line); }
-.profile-news h2 { text-align: center; font-size: 1.5rem; font-style: italic; font-weight: 500; color: var(--title-gold); }
-.profile-news ul { width: fit-content; max-width: 100%; margin: 0 auto; }
-.profile-news li { padding: 5px 0; font-size: 1.12rem; }
-.profile-news span { color: var(--title-quiet); }
-.profile-news a { color: var(--title-text); text-decoration-color: var(--gold); }
+.profile-description { max-width: 640px; margin: 20px auto 0; font-size: 1.2rem; line-height: 1.6; color: var(--title-text); text-wrap: pretty; }
+.profile-description::before, .profile-description::after { content: ""; display: block; width: min(560px, 100%); height: 12px; margin: 0 auto 13px; background: var(--title-line); }
+.profile-description::after { margin: 15px auto 0; }
 
 /* Sections */
 #sections section { padding: 54px 0; }
+#sections section { --here: var(--section-1); }
+#sections section:nth-child(even) { --here: var(--section-2); }
 #sections section:nth-child(4n+1), .skeleton-section-gray { background: var(--section-1) !important; }
 #sections section:nth-child(4n+2), .skeleton-section-light { background: var(--section-2) !important; }
 #sections section:nth-child(4n+3) { background: var(--section-3) !important; }
@@ -114,7 +112,7 @@ section .main-body { font-size: 1.22rem; font-weight: 400; line-height: 1.5; }
 .main-body .by-year .new-year, .main-body .tags span { border-color: var(--line); }
 .main-body .paper-button { font-size: 1.05rem; border-color: var(--gold); }
 .main-body .paper-button:hover { background: var(--cover); border-color: var(--gold); color: var(--cover-ink) !important; }
-.main-body .plain li::before { background: var(--section-1); border-color: var(--accent); }
+.main-body .plain li::before { background: var(--here); border-color: var(--accent); }
 .main-body .plain li:first-child::before { background: var(--accent); }
 .main-body .plain li:not(:last-child)::after { background: var(--gold); }
 
