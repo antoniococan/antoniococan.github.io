@@ -12,7 +12,7 @@
 - <span class="when">Dec 2026</span> <strong>Generic Recovery of Permittivity and Permeability in Anisotropic Maxwell Systems</strong>  
   Jyväskylä Inverse Problems Seminar, University of Jyväskylä, Finland
 - <span class="when">Nov 2025</span> <strong>Characterization of uniqueness, stability, and reducibility for stiffness tensors in 2D</strong>  
-  Rice University, Houston Texas, USA
+  Rice University, Houston, Texas, USA
 - <span class="when">Aug 2024</span> <strong>Higher Dimensional Slowness Surface Distortion</strong>  
   Forum AGENT, Jyväskylä, Finland
 - <span class="when">Dec 2023</span> <strong>Higher Dimensional Slowness Surface Distortion</strong>  
@@ -33,7 +33,7 @@
 - <span class="when">2026</span> <strong>Research visit to Kaie Kubjas</strong>  
   Aalto University, Espoo, Finland
 - <span class="when">2025</span> <strong>Invited research visit by Maarten de Hoop</strong>  
-  Rice University, Houston Texas, USA
+  Rice University, Houston, Texas, USA
 
 #### Conferences and schools attended
 
