@@ -43,6 +43,27 @@ window.addFeatures = () => {
         pdf.before(arxiv);
     });
 
+    // Publications: the abstract opens with a button next to "PDF"
+    document.querySelectorAll('#publications-md details').forEach((details, i) => {
+        const text = document.createElement('div');
+        text.className = 'abstract';
+        text.id = `abstract-${i + 1}`;
+        text.hidden = true;
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'paper-button';
+        button.textContent = details.querySelector('summary').textContent;
+        button.setAttribute('aria-expanded', 'false');
+        button.setAttribute('aria-controls', text.id);
+        button.addEventListener('click', () => {
+            text.hidden = !text.hidden;
+            button.setAttribute('aria-expanded', String(!text.hidden));
+        });
+        details.querySelector('summary').remove();
+        text.append(...details.childNodes);
+        details.replaceWith(button, text);
+    });
+
     // Back to top, on phones
     const top = document.createElement('a');
     top.href = '#page-top';
