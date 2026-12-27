@@ -30,23 +30,32 @@
 
 #### Research visits
 
-- Research visit to Kaie Kubjas at Aalto University, Espoo, Finland
-- Invited research visit by Maarten de Hoop to Rice University, Houston Texas, USA
+- <span class="when">2026</span> <strong>Research visit to Kaie Kubjas</strong>  
+  Aalto University, Espoo, Finland
+- <span class="when">2025</span> <strong>Invited research visit by Maarten de Hoop</strong>  
+  Rice University, Houston Texas, USA
 
 #### Conferences and schools attended
 
-<div class="compact">
-
-- Ten Years Nonlinear Algebra at the Max Planck Institute for Mathematics in the Sciences, 2027, Leipzig, Germany
-- Inverse Days 2026, Jyväskylä, Finland
-- Inverse Days 2025, Helsinki, Finland
-- Inverse Days 2024, Oulu, Finland
-- International Conference on Inverse Problems Theory and Computation & International Summer School of Modern Mathematics – Inverse Problems, Fudan University, Shanghai, China
-- Inverse Days 2023, Lahti, Finland
-- Applied Inverse Problems Conference (AIP2023), Göttingen, Germany
-- Summer School in Microlocal and Probabilistic Methods in Geometry and Dynamics, Paris, France
-- Inverse Days 2022, Tahko, Finland
-- Inverse Problems in Analysis and Geometry, Helsinki, Finland
-- Jyväskylä Summer School, Jyväskylä, Finland
-
-</div>
+- <span class="when">2027</span> <strong>Ten Years Nonlinear Algebra</strong>  
+  Max Planck Institute for Mathematics in the Sciences, Leipzig, Germany
+- <span class="when">2026</span> <strong>Inverse Days</strong>  
+  Jyväskylä, Finland
+- <span class="when">2025</span> <strong>Inverse Days</strong>  
+  Helsinki, Finland
+- <span class="when">2024</span> <strong>Inverse Days</strong>  
+  Oulu, Finland
+- <span class="when">2024</span> <strong>International Conference on Inverse Problems Theory and Computation & International Summer School of Modern Mathematics – Inverse Problems</strong>  
+  Fudan University, Shanghai, China
+- <span class="when">2023</span> <strong>Inverse Days</strong>  
+  Lahti, Finland
+- <span class="when">2023</span> <strong>Applied Inverse Problems Conference (AIP2023)</strong>  
+  Göttingen, Germany
+- <span class="when">2023</span> <strong>Summer School in Microlocal and Probabilistic Methods in Geometry and Dynamics</strong>  
+  Paris, France
+- <span class="when">2022</span> <strong>Inverse Days</strong>  
+  Tahko, Finland
+- <span class="when">2022</span> <strong>Inverse Problems in Analysis and Geometry</strong>  
+  Helsinki, Finland
+- <span class="when">2022</span> <strong>Jyväskylä Summer School</strong>  
+  Jyväskylä, Finland

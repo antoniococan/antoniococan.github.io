@@ -1,15 +1,16 @@
 window.addFeatures = () => {
-    // Dated lists: show each year once ("Dec 2026" or "Spring 2026")
+    // Dated lists: show each year once ("Dec 2026", "Spring 2026" or just "2026")
     document.querySelectorAll('#publications-md ul, #talks-md ul, #teaching-md ul').forEach((list) => {
         const dates = [...list.children].map((item) => {
             const when = item.querySelector('.when');
-            return when && when.textContent.trim().match(/^(\S+) (\d{4})$/);
+            const match = when && when.textContent.trim().match(/^(?:(\S+) )?(\d{4})$/);
+            return { when, part: (match && match[1]) || '', year: match ? match[2] : '' };
         });
-        if (!dates.length || !dates.every(Boolean)) return;
+        if (!dates.some((date) => date.year)) return;
         [...list.children].forEach((item, i) => {
-            const [, part, year] = dates[i];
-            const isNew = i === 0 || dates[i - 1][2] !== year;
-            item.querySelector('.when').innerHTML = `<b>${isNew ? year : ''}</b> ${part}`;
+            const { when, part, year } = dates[i];
+            const isNew = i === 0 || dates[i - 1].year !== year;
+            if (when && year) when.innerHTML = `<b>${isNew ? year : ''}</b> ${part}`;
             item.classList.toggle('new-year', isNew);
         });
         list.classList.add('by-year');
