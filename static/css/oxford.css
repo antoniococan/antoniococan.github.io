@@ -24,7 +24,6 @@
     --cover: #002147;
     --cover-ink: #f6eed9;
     --cover-gold: #dcc48b;
-    --footer: #002147;
     --h-title-color: var(--accent);
     --bs-link-color: var(--accent);
     --book: "EB Garamond", Georgia, serif;
@@ -38,11 +37,43 @@ body, section .main-body { color: var(--ink); }
 /* Menu */
 #mainNav { background: var(--nav); border-bottom: 1px solid var(--gold); box-shadow: none !important; }
 #mainNav .navbar-brand, #mainNav .nav-link, #mainNav .navbar-toggler, .theme-button { color: var(--nav-ink) !important; }
-#mainNav .navbar-brand { font-size: 1.45rem; }
-#mainNav .nav-link { font-size: 1.14rem; font-weight: 500; }
 #mainNav .nav-link:hover, #mainNav .nav-link.active { color: var(--cover-gold) !important; text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 5px; }
-#mainNav .navbar-toggler { border-color: var(--gold); font-family: var(--book); }
-.theme-button:hover { background: rgba(220, 196, 139, .18); }
+.theme-button:hover { background: none; color: var(--cover-gold) !important; }
+
+/* Sizes of the menu bar. The blog uses the same ones (src/components/Header.astro),
+   so nothing moves when changing between the two sites. */
+#mainNav { padding: 0; }
+#mainNav .container { min-height: 77px; }
+#mainNav .navbar-brand { margin: 0; padding: 0; font-size: 23px; font-weight: 600 !important; line-height: 44px; }
+#mainNav .nav-link { margin: 0 !important; padding: 8px 0 !important; font-size: 18px; font-weight: 600; line-height: 28px; }
+.theme-button { display: grid; place-content: center; width: 44px; height: 44px; margin-left: 12px; padding: 0; }
+.theme-button i::before, #mainNav .navbar-toggler i::before { content: ""; display: block; width: 24px; height: 24px; background: currentColor; -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat; }
+.theme-button .bi-moon-fill { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z'/%3E%3C/svg%3E"); }
+.theme-button .bi-sun-fill { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14.828 14.828a4 4 0 1 0 -5.656 -5.656a4 4 0 0 0 5.656 5.656z M6.343 17.657l-1.414 1.414 M6.343 6.343l-1.414 -1.414 M17.657 6.343l1.414 -1.414 M17.657 17.657l1.414 1.414 M4 12h-2 M12 4v-2 M20 12h2 M12 20v2'/%3E%3C/svg%3E"); }
+#mainNav .navbar-toggler { align-items: center; gap: 8px; height: 40px; padding: 0 12px; border: 1px solid var(--gold); border-radius: 6px; font-family: var(--book); font-size: 15px; font-weight: 600; line-height: 1; }
+#mainNav .navbar-toggler:focus { box-shadow: none; }
+#mainNav .navbar-toggler:focus-visible { outline: 2px dashed var(--cover-gold); outline-offset: 2px; }
+#mainNav .navbar-toggler i { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6h16 M7 12h13 M10 18h10'/%3E%3C/svg%3E"); }
+#mainNav .navbar-toggler[aria-expanded="true"] i { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 6l-12 12 M6 6l12 12'/%3E%3C/svg%3E"); }
+#mainNav .navbar-toggler i::before { width: 20px; height: 20px; }
+@media (min-width: 992px) {
+    #mainNav .navbar-nav { gap: 32px; }
+}
+@media (max-width: 991px) {
+    #mainNav .container { padding: 0 20px !important; }
+    #mainNav .navbar-toggler { display: flex; }
+    #mainNav .navbar-brand { line-height: 77px; }
+    #mainNav .navbar-nav { margin: 0 !important; padding: 4px 0 16px; }
+    .theme-button { margin: 0 8px 0 auto; }
+}
+@media (max-width: 480px) {
+    #mainNav .container { padding: 0 16px !important; }
+    #mainNav .navbar-brand { font-size: 20px; }
+}
+@media (max-width: 350px) {
+    #mainNav .navbar-brand { font-size: 17px; }
+    .theme-button { margin-right: 0; }
+}
 
 /* Title page */
 .profile-header { display: block; padding: 112px 20px 40px; text-align: center; background: var(--page) !important; color: var(--title-text); }
@@ -90,8 +121,11 @@ body > .cv-content { text-align: center; background: none !important; }
 .cv-content h1 i { margin-right: .35em; }
 .cv-content p { font-size: 1.25rem; font-weight: 400; color: var(--title-text); }
 .cv-divider { margin-inline: auto; background: var(--gold); }
-.bg-bottom { background: var(--footer); border-top: 1px solid var(--gold); }
-footer .text-white-50 { font-size: 1.12rem; }
+/* The footer always has the colour of the menu bar */
+.bg-bottom { padding: 48px 16px !important; background: var(--nav); border-top: 1px solid var(--gold); }
+footer .text-white-50, footer .text-white-50 a { color: var(--nav-ink) !important; }
+footer .container { padding: 0 !important; }
+footer .text-white-50 { font-size: 18px; line-height: 27px; }
 .to-top { background: var(--cover); color: var(--cover-gold); border: 1px solid var(--gold); }
 
 @media (min-width: 601px) {
