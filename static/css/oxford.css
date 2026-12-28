@@ -31,7 +31,7 @@
     --h-title-color: var(--accent);
     --bs-link-color: var(--accent);
     --book: "EB Garamond", Georgia, serif;
-    --title: "Cormorant Garamond", Georgia, serif;
+    --title: "Ibarra Real Nova", Georgia, serif;
 }
 
 html, body, body > main, .page-skeleton { background: var(--page) !important; }
