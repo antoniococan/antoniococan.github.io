@@ -16,11 +16,11 @@
 
 #### Research interests
 
-Inverse problems; algebraic geometry; computational algebra.
-
-#### Technical skills
-
-Magma, Mathematica, C, C++, Raylib, Git, LaTeX, Linux, Windows, macOS
+<dl class="fields">
+<div><dt>Fields</dt><dd>Inverse problems, algebraic geometry, computational algebra</dd></div>
+<div><dt>Computer algebra</dt><dd>Magma, Macaulay2, Mathematica</dd></div>
+<div><dt>Programming</dt><dd>C, C++</dd></div>
+</dl>
 
 #### My research
 

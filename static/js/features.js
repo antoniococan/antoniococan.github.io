@@ -16,19 +16,6 @@ window.addFeatures = () => {
         list.classList.add('by-year');
     });
 
-    // Technical skills: one tag for each item between commas
-    const heading = [...document.querySelectorAll('#home-md h4')].find((h) => h.textContent.trim() === 'Technical skills');
-    const skills = heading && heading.nextElementSibling;
-    if (skills && skills.tagName === 'P') {
-        const tags = skills.textContent.split(',').map((skill) => {
-            const tag = document.createElement('span');
-            tag.textContent = skill.trim();
-            return tag;
-        });
-        skills.replaceChildren(...tags);
-        skills.classList.add('tags');
-    }
-
     // Publications: "arXiv:2612.06146 · PDF" becomes two buttons
     document.querySelectorAll('#publications-md a[href*="arxiv.org/pdf/"]').forEach((pdf) => {
         const text = pdf.previousSibling;

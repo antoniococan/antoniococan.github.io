@@ -112,12 +112,18 @@ section .main-body { font-size: 1.22rem; font-weight: 400; line-height: 1.5; }
 .main-body a { color: var(--accent); text-decoration-color: var(--gold); }
 .main-body .when { color: var(--muted); }
 .main-body .by-year .when b { font-family: var(--book); font-size: 1.55rem; color: var(--accent); }
-.main-body .by-year .new-year, .main-body .tags span { border-color: var(--line); }
+.main-body .by-year .new-year { border-color: var(--line); }
 .main-body .paper-button { font-size: 1.05rem; border-color: var(--gold); }
 .main-body .paper-button:hover { background: var(--cover); border-color: var(--gold); color: var(--cover-ink) !important; }
 .main-body .plain li::before { background: var(--here); border-color: var(--accent); }
 .main-body .plain li:first-child::before { background: var(--accent); }
 .main-body .plain li:not(:last-child)::after { background: var(--gold); }
+
+/* Research interests: a small table with thin lines */
+.main-body .fields { max-width: 800px; margin: 0 0 34px; border-bottom: 1px solid var(--line); }
+.main-body .fields div { display: grid; grid-template-columns: 210px 1fr; gap: 0 24px; padding: 9px 0; border-top: 1px solid var(--line); }
+.main-body .fields dt { font-weight: 400; font-variant-caps: small-caps; letter-spacing: .03em; color: var(--title-gold); }
+.main-body .fields dd { margin: 0; }
 
 /* My research: each topic has two pictures beside the text */
 .main-body h5 { margin: 0 0 6px; font-family: var(--book); font-size: 1.32rem; font-weight: 600; color: var(--accent); }
@@ -173,5 +179,6 @@ footer .text-white-50, footer .text-white-50 div { font-size: 18px; font-weight:
     #sections section { padding: 40px 0; }
 }
 @media (max-width: 600px) {
+    .main-body .fields div { grid-template-columns: 1fr; }
     .profile-links { margin-top: 0; }
 }
