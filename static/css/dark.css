@@ -1,23 +1,27 @@
-/* Dark theme: only the colours change. The media attribute of its <link>
+/* Dark theme: only the colours change. The text is parchment and not white,
+   because this is easier on the eyes. The media attribute of its <link>
    and theme.js decide when it is used. */
 :root {
-    --page: #0d1728;
-    --curve: #f6eed9;
-    --section-1: #13213a;
-    --section-2: #0d1728;
-    --section-3: #13213a;
-    --section-4: #0d1728;
-    --heading: #f6eed9;
-    --title-text: #f6eed9;
-    --title-quiet: #c7c1b3;
-    --title-gold: #dcc48b;
-    --title-link: #dcc48b;
-    --ink: #ece3d0;
-    --muted: #b9af9b;
-    --accent: #dcc48b;
-    --line: #353d4e;
-    --nav: #09101e;
-    --cover: #09101e;
-    --skeleton-base: #25324a;
+    --page: #141f32;
+    --curve: #e2d6ba;
+    --section-1: #1b2840;
+    --section-2: #141f32;
+    --section-3: #1b2840;
+    --section-4: #141f32;
+    --heading: #e2d6ba;
+    --title-text: #e2d6ba;
+    --title-quiet: #b8af9a;
+    --title-gold: #cdb47c;
+    --title-link: #cdb47c;
+    --ink: #d5cbb5;
+    --muted: #a9a08c;
+    --accent: #cdb47c;
+    --line: #3c4557;
+    --nav: #0f1828;
+    --nav-ink: #e2d6ba;
+    --cover: #0f1828;
+    --cover-ink: #e2d6ba;
+    --cover-gold: #cdb47c;
+    --skeleton-base: #2b3950;
 }
 .skeleton-block::after { background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .08), transparent); }
