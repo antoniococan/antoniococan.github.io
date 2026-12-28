@@ -25,14 +25,14 @@ sections:
     title: Latest
   - id: home
     nav: Home
-    title: Research profile
+    title: Research Profile
     href: '#page-top' # Default to '#<id>' if not specified
   - id: publications
     nav: Publications
     title: Publications
   - id: talks
-    nav: Conferences & talks
-    title: Conferences & talks
+    nav: Conferences & Talks
+    title: Conferences & Talks
   - id: teaching
     nav: Teaching
     title: Teaching
