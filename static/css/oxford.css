@@ -93,11 +93,9 @@ body, section .main-body { color: var(--ink); }
 .profile-links { justify-content: center; font-size: 1.16rem; }
 .profile-links a, .profile-links i { color: var(--title-link); }
 .profile-links a:hover { color: var(--title-text); }
-.profile-description { max-width: 640px; margin: 25px auto 0; font-size: 1.2rem; line-height: 1.6; color: var(--title-text); text-wrap: pretty; }
-.profile-description::before, .profile-description::after { content: ""; display: block; width: min(560px, 100%); height: 1px; margin: 0 auto 18px; background: linear-gradient(90deg, transparent, var(--gold) 28%, var(--gold) 72%, transparent); }
-.profile-description::after { margin: 20px auto 0; }
+.profile-description { max-width: 640px; margin: 22px auto 0; font-size: 1.2rem; line-height: 1.6; color: var(--title-text); text-wrap: pretty; }
 .profile-description p { margin: 0; }
-.profile-description .profile-status { max-width: none; margin-top: 14px; font-size: inherit; font-weight: 600; line-height: inherit; color: inherit; }
+.profile-description .profile-status { max-width: none; margin-top: 14px; font-size: 1.3rem; font-style: italic; font-weight: 600; line-height: 1.45; color: var(--title-gold); }
 
 /* Sections */
 #sections section { padding: 54px 0; }
