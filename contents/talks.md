@@ -2,7 +2,7 @@
 
 - <span class="when">Jan 2027</span> <strong>Thesis Defence</strong>  
   University of Jyväskylä, Finland · 22 January 2027
-- <span class="when">Jan 2027</span> <strong>Algebraic Geometry of Characteristic Varieties in Anisotropic Hyperbolic Inverse Problems</strong>  
+- <span class="when">Jan 2027</span> <strong>Algebraic Geometry of Waves in Anisotropic Materials</strong>  
   Special Nonlinear Algebra Day, Max Planck Institute for Mathematics in the Sciences, Leipzig, Germany
 - <span class="when">Jan 2027</span> <strong>Algebraic Geometry of Characteristic Varieties in Anisotropic Hyperbolic Inverse Problems</strong>  
   Analysis Seminar, University of Jyväskylä, Finland
