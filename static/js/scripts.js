@@ -9,11 +9,37 @@ function stringifyValue(value) {
     return value == null ? '' : value.toString();
 }
 
+// GitHub Pages says when the site was last published, see loadConfig
+let lastPublished = '';
+
+function formatDate(value) {
+    const date = new Date(value || '');
+    if (Number.isNaN(date.getTime())) {
+        return '';
+    }
+
+    return date.toLocaleDateString('en-GB', {
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric',
+        timeZone: 'Europe/Helsinki',
+    });
+}
+
 function decodeText(value) {
     const textarea = document.createElement('textarea');
     textarea.innerHTML = String(value);
-    // {year} in contents/config.yml becomes the current year
-    return textarea.value.replaceAll('{year}', new Date().getFullYear());
+
+    // Without a date, a line with {updated} stays empty
+    if (!lastPublished && textarea.value.includes('{updated}')) {
+        return '';
+    }
+
+    // {year} in contents/config.yml becomes the current year,
+    // and {updated} becomes the day of the last change of the site
+    return textarea.value
+        .replaceAll('{year}', new Date().getFullYear())
+        .replaceAll('{updated}', lastPublished);
 }
 
 function setElementValue(element, value) {
@@ -280,7 +306,10 @@ function typesetMath() {
 
 function loadConfig() {
     return fetch(content_dir + config_file)
-        .then(response => response.text())
+        .then(response => {
+            lastPublished = formatDate(response.headers.get('Last-Modified'));
+            return response.text();
+        })
         .then(text => jsyaml.load(text) || {})
         .catch(error => {
             console.log(error);
