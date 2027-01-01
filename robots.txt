@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://antoniococan.github.io/sitemap.xml
+Sitemap: https://antoniococan.github.io/blogcocan/sitemap-index.xml
