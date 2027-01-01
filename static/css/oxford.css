@@ -96,6 +96,10 @@ body, section .main-body { color: var(--ink); }
 .profile-description { max-width: 640px; margin: 22px auto 0; font-size: 1.2rem; line-height: 1.6; color: var(--title-text); text-wrap: pretty; }
 .profile-description p { margin: 0; }
 .profile-description .profile-status { max-width: none; margin-top: 14px; font-size: 1.3rem; font-style: italic; font-weight: 600; line-height: 1.45; color: var(--title-gold); }
+.profile-description .profile-contact { margin-top: 8px; }
+.profile-contact a { color: var(--title-link); font-weight: 600; white-space: nowrap; text-decoration: underline; text-decoration-color: var(--title-gold); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.profile-contact a:hover { color: var(--title-text); }
+.profile-contact:has(#profile-contact:empty) { display: none; }
 
 /* Sections */
 #sections section { padding: 54px 0; }
